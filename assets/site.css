@@ -9,7 +9,7 @@ img{max-width:100%}
 h1,h2,h3,.disp{font-family:'Big Shoulders Display',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
 em{font-style:normal;color:var(--lime-dk)}
 .dark em,.ink em,.hero em,.page-hero em{color:var(--lime)}
-.cta em{color:var(--ink);background:linear-gradient(0deg,rgba(255,255,255,.55) 0 22%,transparent 22%)}
+.cta em{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(255,255,255,.75);text-decoration-thickness:6px;text-underline-offset:8px}
 
 /* Preview bar */
 .mock-note{background:var(--lime);color:var(--ink);text-align:center;font-size:13px;font-weight:600;letter-spacing:.04em;padding:9px 18px}
@@ -19,7 +19,7 @@ em{font-style:normal;color:var(--lime-dk)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 -2px var(--ink)}
 .btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .btn.line:hover{background:rgba(255,255,255,.1)}
-.btn.dark{background:var(--char);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
 .btn.dark:hover{box-shadow:0 8px 0 -2px var(--lime)}
 .btn .arr{font-family:'Archivo',sans-serif;font-weight:700;font-size:18px}
 .row{display:flex;gap:14px;flex-wrap:wrap}
@@ -42,8 +42,9 @@ nav.shrink .nav-logo img{height:46px}
 .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* Sections */
-section{padding:84px 56px}
-.dark{background:var(--char);color:#fff}
+section{padding:88px 56px}
+.light{background-color:var(--concrete)}
+.dark{background:var(--ink);color:#fff}
 .ink{background:var(--ink);color:#fff}
 .plate{background:var(--plate)}
 .grid-bg{background-image:linear-gradient(rgba(39,41,38,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(39,41,38,.06) 1px,transparent 1px);background-size:48px 48px}
@@ -291,4 +292,100 @@ footer{background:var(--ink);color:var(--mute-d);padding:64px 56px 30px}
 }
 @media(max-width:360px){.nav-cta{display:none}}
 @media(min-width:901px){.hero p{max-width:760px;text-wrap:balance}}
+
+/* ===== v2 layout pieces ===== */
+.dark h2,.dark h3{color:#fff}
+.sec-head{margin-bottom:40px}
+.sec-head .lead{margin-top:-6px}
+.head-row .lead{max-width:640px}
+
+/* Built in house: steel-beam strip */
+.beam{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px}
+.beam:before{content:"";position:absolute;left:0;right:0;top:34px;height:10px;background:var(--char);border-top:3px solid var(--lime)}
+.beam-step{position:relative;padding:0 26px 0 0}
+.beam-icon{position:relative;z-index:1;width:78px;height:78px;border-radius:4px;background:var(--lime);display:grid;place-items:center;margin-bottom:26px;box-shadow:0 0 0 8px var(--concrete)}
+.beam-icon svg{width:40px;height:40px;stroke:var(--ink);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.beam-step h3{font-size:36px;margin-bottom:8px}
+.beam-step p{color:var(--mute);line-height:1.65}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:8px}
+.review{position:relative;background:var(--char);border-radius:4px;padding:34px 34px 30px;border-top:5px solid var(--lime);display:flex;flex-direction:column}
+.light .review{background:#fff}
+.review:before{content:"\201C";position:absolute;right:24px;top:6px;font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:110px;line-height:1;color:rgba(205,220,41,.25)}
+.review blockquote{font-size:18px;line-height:1.7;color:rgba(255,255,255,.9);flex:1}
+.light .review blockquote{color:var(--char)}
+.review cite{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;font-style:normal}
+.review cite b{font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:22px;letter-spacing:.04em;text-transform:uppercase;color:var(--lime)}
+.light .review cite b{color:var(--char)}
+.review cite span{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute-d)}
+.light .review cite span{color:var(--mute)}
+.stars{color:var(--lime);letter-spacing:2px;font-size:16px;margin-bottom:12px}
+.light .stars{color:var(--lime-dk)}
+
+/* Home quick-start form */
+.quick{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.quick .contact-form{margin:0}
+.quick-call{display:flex;align-items:center;gap:16px;margin-top:28px;padding:22px 24px;background:var(--char);color:#fff;border-radius:4px}
+.quick-call b{display:block;font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:36px;line-height:1;color:var(--lime)}
+.quick-call span{font-size:14px;color:var(--mute-d)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+select.form-input{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23272926' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px;padding-right:44px}
+
+/* Why Titan proof tiles */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
+.tile{background:var(--char);border-radius:4px;padding:30px 26px;border-left:5px solid var(--lime)}
+.tile b{display:block;font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:54px;line-height:.95;color:var(--lime);text-transform:uppercase;margin-bottom:12px}
+.tile h3{font-size:26px;margin-bottom:8px}
+.tile p{color:var(--mute-d);line-height:1.6}
+
+/* Service area */
+.area{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.chip{font-weight:600;font-size:15px;padding:9px 14px;border-radius:4px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff}
+.light .chip{background:#fff;border-color:var(--line);color:var(--char)}
+.chip.lime{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.facts{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.fact{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.fact .label{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:4px}
+.fact .val{font-size:18px;line-height:1.55}
+.fact a:hover{color:var(--lime)}
+
+/* Buildings page */
+.bldg{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end;margin-bottom:34px}
+.bldg h2{margin-bottom:14px}
+.uses h4,.opts h4{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime-dk);margin:0 0 10px}
+.dark .uses h4,.dark .opts h4{color:var(--lime)}
+.uses ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-bottom:22px}
+.uses li{display:flex;gap:10px;align-items:baseline;font-weight:500}
+.uses li:before{content:"";flex:none;width:10px;height:10px;background:var(--lime);transform:translateY(-1px)}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.jump a{font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;padding:12px 18px;border-radius:4px;border:2px solid rgba(255,255,255,.7);color:#fff}
+.jump a:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.dark .cat-count{background:var(--lime)}
+
+@media(max-width:1100px){
+  .beam{grid-template-columns:1fr 1fr;row-gap:40px}
+  .beam:before{display:none}
+  .proof{grid-template-columns:1fr 1fr}
+  .reviews{grid-template-columns:1fr}
+}
+@media(max-width:900px){
+  .beam{grid-template-columns:1fr;row-gap:28px}
+  .beam-step{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:0}
+  .beam-icon{width:64px;height:64px;margin:0;box-shadow:none}
+  .beam-icon svg{width:32px;height:32px}
+  .beam-step h3{font-size:30px}
+  .review{padding:28px 22px 24px}
+  .review cite{flex-direction:column;align-items:flex-start;gap:4px}
+  .quick,.area,.bldg{grid-template-columns:1fr;gap:30px}
+  .form-row{grid-template-columns:1fr;gap:0}
+  .proof{grid-template-columns:1fr}
+  .tile b{font-size:44px}
+  .uses ul{grid-template-columns:1fr}
+  .jump a{font-size:17px;padding:10px 14px}
+  .cta:before{display:none}
+  .cta h2{text-align:center}
+}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}

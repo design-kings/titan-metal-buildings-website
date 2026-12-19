@@ -1,10 +1,10 @@
 # Titan Metal Buildings website
 
-Static four-page site (Home, About, Portfolio, Contact, plus 404) built by DesignKings.
+Static four-page site (Home, Why Titan, Buildings, Contact Us, plus 404; about.html and portfolio.html redirect to the new pages) built by DesignKings.
 
 - Preview: https://design-kings.github.io/titan-metal-buildings-website/ (noindex, robots Disallow, "PREVIEW FOR REVIEW" bar)
 - Final domain: to be decided (the Facebook cover shows TitanMetalDFW.com). Add canonical and og:url tags at launch.
-- `assets/site.css` is linked with `?v=1` and `assets/site.js` with `?v=1`. Bump the number on all pages whenever either file changes.
+- `assets/site.css` is linked with `?v=2` and `assets/site.js` with `?v=2`. Bump the number on all pages whenever either file changes.
 - Theme: charcoal #272926 and lime #CDDC29 from the logo; Big Shoulders Display for headings, Archivo for body text.
 - Photos in `assets/img/gallery/` come from the Titan Facebook page. Originals as pulled are in `assets/img/fb/`.
 - Contact form posts to Web3Forms; set the access key in `contact.html` (data-access-key). Until then it asks people to call.
